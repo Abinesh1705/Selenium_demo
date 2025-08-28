@@ -1,0 +1,9 @@
+package SeleniumTestng;
+
+import org.testng.annotations.Test;
+
+public class Assertion_Demo {
+  @Test
+  public void f() {
+  }
+}

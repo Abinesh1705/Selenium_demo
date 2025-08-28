@@ -1,0 +1,28 @@
+package SeleniumTestng;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+public class DemoBlaze_Task {
+  @Test
+  public void login(String user,String pass) {
+	  WebDriver driver = new ChromeDriver();
+	  driver.get("https://demoblaze.com/");
+	  
+	  driver.manage().window().maximize();
+	  WebElement signup = driver.findElement(By.id("signin2"));
+	  signup.click();
+	  
+	  WebElement uname = driver.findElement(By.id("sign-username"));
+	  uname.sendKeys(user);
+	  
+	  WebElement upass = driver.findElement(By.id("sign-password"));
+	  upass.sendKeys(pass);
+	  
+	  WebElement btn = driver.findElement(By.xpath("//button[@onclick='register()']"));
+	  btn.click();
+  }
+}

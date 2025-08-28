@@ -1,0 +1,37 @@
+package SeleniumTestng;
+
+import org.testng.annotations.Test;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Parameters;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.testng.annotations.AfterTest;
+
+public class Cross_Browser {
+  @Test
+  @Parameters({"browser"})
+  public void actualTest(String browser) {
+	  if (browser.equalsIgnoreCase("chrome")){
+		  WebDriver driver = new ChromeDriver();
+	  }
+	  else if (browser.equalsIgnoreCase("firefox")){
+		  WebDriver driver = new FirefoxDriver();
+	  }
+	  else if (browser.equalsIgnoreCase("edge")){
+		  WebDriver driver = new EdgeDriver();
+	  }
+	  
+	  
+  }
+  @BeforeTest
+  public void beforeTest() {
+	  
+  }
+
+  @AfterTest
+  public void afterTest() {
+  }
+
+}

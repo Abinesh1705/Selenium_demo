@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="methods" name="Suite">
+	<test thread-count="5" parallel="methods" name="Test">
+		<classes>
+			<class name="SeleniumTestng.DemoBlaze_Task" />
+			<parameter name="user" value="Abinesh"></parameter>
+			<parameter name="pass" value="Abinesh@1714"></parameter>
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->
